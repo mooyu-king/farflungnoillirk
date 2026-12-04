@@ -1,6 +1,6 @@
-:HL["/_next/static/css/c69db40e96c4b20b.css","style"]
+:HL["/_next/static/css/44804a56e40c1f75.css","style"]
 :HL["/_next/static/css/870fe40d97604916.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"Krillion","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"games","h":96,"c":"$Q2"}]]
-0:{"b":"uD0cNb5H9NXcQt1_XPZCA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Fm3iy0zVGndfjpG1f-GQz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

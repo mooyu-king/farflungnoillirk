@@ -122,3 +122,5 @@
 }
 
 @media (min-width: 1000px) and (min-height: 501px) { .xmas-atlas krillion-player { max-width: min(100%, max(540px, calc((100svh - 365px) * 16 / 9))); margin-inline: auto; } }
+
+.xmas-shot figcaption, .xmas-heading p { text-align: justify; text-align-last: start; }
