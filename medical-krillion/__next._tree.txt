@@ -3,4 +3,4 @@
 :HL["/_next/static/css/2ee0810dfe5aace7.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"medical-krillion","h":96,"c":"$Q2"}]]
-0:{"b":"QLOSh7tZpOK6se8f6uVZN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"F_n16ueXywd2iavURcq40","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
