@@ -1,26 +1,26 @@
 1:"$Sreact.fragment"
-2:"static/chunks/392-cb5f2c4f3a98b89d.js"
-3:"static/chunks/app/page-e429bfe00c44d728.js"
-4:I[8392,["392","$2","974","$3"],"Shell"]
-5:I[5798,[],""]
-6:I[6044,[],""]
-7:"static/chunks/app/layout-05630272e3c565f9.js"
-8:I[2490,["392","$2","177","$7"],""]
-9:I[7647,["392","$2","177","$7"],"default"]
-10:I[7935,[],"OutletBoundary"]
+2:"static/chunks/857-f163f5d3eb834138.js"
+3:"static/chunks/app/page-be9f649e522e6ad5.js"
+4:I[7857,["857","$2","974","$3"],"Shell"]
+5:I[5015,[],""]
+6:I[8523,[],""]
+7:"static/chunks/app/layout-13702484d32abdc9.js"
+8:I[3279,["857","$2","177","$7"],""]
+9:I[6798,["857","$2","177","$7"],"default"]
+10:I[1054,[],"OutletBoundary"]
 11:"$Sreact.suspense"
 14:"ViewportBoundary"
-15:I[7935,[],"$14"]
+15:I[1054,[],"$14"]
 16:"MetadataBoundary"
-17:I[7935,[],"$16"]
-18:I[8782,[],"IconMark"]
+17:I[1054,[],"$16"]
+18:I[5579,[],"IconMark"]
 :HL["/_next/static/css/44804a56e40c1f75.css","style"]
 b:X
 e:X
 e:C
 f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
 c:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/44804a56e40c1f75.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}],["$","$L8",null,{"src":"https://data.1back.link/js/app.js","data-api":"https://data.1back.link/api/send","data-domain":"farflungnoillirk.com","strategy":"afterInteractive"}],["$","$L9",null,{}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Farflung, Noillirk & Krillion — Games & Guides"}],["$","meta","1",{"name":"description","content":"Explore Farflung geography, Noillirk common answers and Krillion rare-answer trivia. Open independent editions and learn their rules and scoring."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"icon","href":"/favicon.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L18","5",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"F_n16ueXywd2iavURcq40"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/44804a56e40c1f75.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]}],["$","$L8",null,{"src":"https://data.1back.link/js/app.js","data-api":"https://data.1back.link/api/send","data-domain":"farflungnoillirk.com","strategy":"afterInteractive"}],["$","$L9",null,{}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Farflung, Noillirk & Krillion — Games & Guides"}],["$","meta","1",{"name":"description","content":"Explore Farflung geography, Noillirk common answers and Krillion rare-answer trivia. Open independent editions and learn their rules and scoring."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link","3",{"rel":"icon","href":"/favicon.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","$L18","5",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$b"}},"a":"$@1a","u":"$@1b","b":"2YP2T9AKvdmxEqhTtagNl"}
 12:null
 b:300
 1b:true
