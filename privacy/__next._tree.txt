@@ -1,4 +1,4 @@
 :HL["/_next/static/css/44804a56e40c1f75.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"privacy","s":["_not-found","_global-error","eraly-game","football-krillion","fortillion","games","gd-krillion","medical-krillion","robots.txt","sitemap.xml","xmasillion"]},"h":96,"c":"$Q2"}]]
-0:{"b":"2YP2T9AKvdmxEqhTtagNl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"zG6qhyZrqSw__GdEcxSao","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
