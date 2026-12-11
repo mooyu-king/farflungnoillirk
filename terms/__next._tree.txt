@@ -1,4 +1,4 @@
-:HL["/_next/static/css/44804a56e40c1f75.css","style"]
+:HL["/_next/static/css/6f89b51a1deebd90.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"slug","t":"d","k":"terms","s":["_not-found","_global-error","eraly-game","football-krillion","fortillion","games","gd-krillion","medical-krillion","robots.txt","sitemap.xml","xmasillion"]},"h":96,"c":"$Q2"}]]
-0:{"b":"r_Uo4mGGCuMytmQXfZTza","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"slug","t":"d","k":"terms","s":["_not-found","_global-error","eraly-game","football-krillion","fortillion","games","gd-krillion","marvel-krillion","medical-krillion","robots.txt","sitemap.xml","xmasillion"]},"h":96,"c":"$Q2"}]]
+0:{"b":"fvUaZRWg-ba3M69wa23D7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

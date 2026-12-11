@@ -1,6 +1,6 @@
-:HL["/_next/static/css/44804a56e40c1f75.css","style"]
+:HL["/_next/static/css/6f89b51a1deebd90.css","style"]
 :HL["/_next/static/css/83464c8563b37049.css","style"]
 :HL["/_next/static/css/52e5158d10fe0f35.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"fortillion","h":96,"c":"$Q2"}]]
-0:{"b":"r_Uo4mGGCuMytmQXfZTza","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fvUaZRWg-ba3M69wa23D7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
