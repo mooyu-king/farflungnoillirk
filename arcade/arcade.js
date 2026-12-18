@@ -1,5 +1,5 @@
 (()=>{
- const data=[{"title":"Doomsday Quiz","path":"/doomsday-quiz/","cover":"/arcade/doomsday-quiz/doomsdayquiz-flight.webp","source":"https://doomsdayquiz.games","hook":"Navigate clues without a list of choices","drill":[["place","Which city hosted an event? What belongs in the box?","The city","The country","0","Match the scale of the requested place."],["scope","A location appears in two films. What breaks the tie?","Release order alone","The event in the clue","1","Identify the exact event before choosing its setting."]]}],host=location.hostname,home=()=>location.pathname==='/',select=s=>document.querySelector(s)
+ const data=[{"title":"Gym Krillion","path":"/gym-krillion/","cover":"/arcade/gym-krillion/gymkrillion-cat.webp","source":"https://gymkrillion.online","entry":"/play/","hook":"Switch languages without losing the clue","drill":[["Spanish","What does toalla name in a gym bag?","Towel","Timer","0","Toalla means towel. The similar opening sound can be misleading."],["English","Which word would you use for a bolsa de deporte?","Sports hall","Gym bag","1","The phrase describes something you carry."]]},{"title":"Liftillion","path":"/liftillion/","cover":"/arcade/liftillion/gymkrillion-panda.webp","source":"https://gymkrillion.online","entry":"/play-lift/","hook":"Translate the equipment around you","drill":[["Spanish","Which item can be called una barra?","Bar","Mat","0","A bar is the long implement in this example."],["Chinese","Which word does 杠铃片 describe?","Bench","Weight plate","1","The final character points to a plate rather than a whole barbell."]]},{"title":"Doomsday Quiz","path":"/doomsday-quiz/","cover":"/arcade/doomsday-quiz/doomsdayquiz-flight.webp","source":"https://doomsdayquiz.games","entry":"/play/","hook":"Navigate clues without a list of choices","drill":[["place","Which city hosted an event? What belongs in the box?","The city","The country","0","Match the scale of the requested place."],["scope","A location appears in two films. What breaks the tie?","Release order alone","The event in the clue","1","Identify the exact event before choosing its setting."]]}],host=location.hostname,home=()=>location.pathname==='/',select=s=>document.querySelector(s)
  const el=(tag,c,html)=>{const x=document.createElement(tag);x.className=c;x.innerHTML=html;return x}
  const links=data.map(g=>'<a href="'+g.path+'">'+g.title+'</a>').join('')
  const cards=data.map(g=>'<a href="'+g.path+'"><img loading="lazy" width="160" height="90" alt="'+g.title+' game cover" src="'+g.cover+'"><span><b>'+g.title+'</b><small>'+g.hook+'</small></span><span aria-hidden="true">↗</span></a>').join('')
@@ -53,10 +53,11 @@
  open.onclick=()=>{
  stop();frame?.remove();delete player.dataset.ready
  frame=document.createElement('iframe');frame.title=current.title;frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin'
- frame.src=current.source+'/play/';box.classList.add('arc-running');open.hidden=true;back.hidden=false;box.append(frame);msg.textContent='Opening game…';box.scrollIntoView({block:'center',behavior:'instant'})
+ frame.src=current.source+(open.dataset.entry||current.entry||'/play/');delete open.dataset.entry;box.classList.add('arc-running');open.hidden=true;back.hidden=false;box.append(frame);msg.textContent='Opening game…';box.scrollIntoView({block:'center',behavior:'instant'})
  timer=setInterval(()=>frame?.contentWindow?.postMessage('check-game',current.source),350)
  deadline=setTimeout(()=>{reset();msg.textContent='The game did not respond. Try again or open the official site.';open.querySelector('span').textContent='Try again'},22000)
  }
+ const daily=select('#arc-daily');if(daily)daily.onclick=()=>{open.dataset.entry='/play-daily/';open.click()}
  back.onclick=reset
  zoom.onclick=async()=>{if(document.fullscreenElement){await document.exitFullscreen();return}
  if(player.classList.contains('arc-full'))player.classList.remove('arc-full')
