@@ -1,15 +1,16 @@
 (()=>{
- const data=[{"title":"Gym Krillion","path":"/gym-krillion/","cover":"/arcade/gym-krillion/gymkrillion-cat.webp","source":"https://gymkrillion.online","entry":"/play/","hook":"Switch languages without losing the clue","drill":[["Spanish","What does toalla name in a gym bag?","Towel","Timer","0","Toalla means towel. The similar opening sound can be misleading."],["English","Which word would you use for a bolsa de deporte?","Sports hall","Gym bag","1","The phrase describes something you carry."]]},{"title":"Liftillion","path":"/liftillion/","cover":"/arcade/liftillion/gymkrillion-panda.webp","source":"https://gymkrillion.online","entry":"/play-lift/","hook":"Translate the equipment around you","drill":[["Spanish","Which item can be called una barra?","Bar","Mat","0","A bar is the long implement in this example."],["Chinese","Which word does 杠铃片 describe?","Bench","Weight plate","1","The final character points to a plate rather than a whole barbell."]]},{"title":"Doomsday Quiz","path":"/doomsday-quiz/","cover":"/arcade/doomsday-quiz/doomsdayquiz-flight.webp","source":"https://doomsdayquiz.games","entry":"/play/","hook":"Navigate clues without a list of choices","drill":[["place","Which city hosted an event? What belongs in the box?","The city","The country","0","Match the scale of the requested place."],["scope","A location appears in two films. What breaks the tie?","Release order alone","The event in the clue","1","Identify the exact event before choosing its setting."]]}],host=location.hostname,home=()=>location.pathname==='/',select=s=>document.querySelector(s)
+ const data=[{"title":"Siege Krillion","path":"/siege-krillion/","cover":"/winter/farflungnoillirk-siege-krillion-cover.webp","source":"https://siegekrillion.net","entry":"/partner/","hook":"The map room"},{"title":"Gym Krillion","path":"/gym-krillion/","cover":"/arcade/gym-krillion/gymkrillion-cat.webp","source":"https://gymkrillion.online","entry":"/play/","hook":"Switch languages without losing the clue","drill":[["Spanish","What does toalla name in a gym bag?","Towel","Timer","0","Toalla means towel. The similar opening sound can be misleading."],["English","Which word would you use for a bolsa de deporte?","Sports hall","Gym bag","1","The phrase describes something you carry."]]},{"title":"Liftillion","path":"/liftillion/","cover":"/arcade/liftillion/gymkrillion-panda.webp","source":"https://gymkrillion.online","entry":"/play-lift/","hook":"Translate the equipment around you","drill":[["Spanish","Which item can be called una barra?","Bar","Mat","0","A bar is the long implement in this example."],["Chinese","Which word does 杠铃片 describe?","Bench","Weight plate","1","The final character points to a plate rather than a whole barbell."]]},{"title":"Doomsday Quiz","path":"/doomsday-quiz/","cover":"/arcade/doomsday-quiz/doomsdayquiz-flight.webp","source":"https://doomsdayquiz.games","entry":"/play/","hook":"Navigate clues without a list of choices","drill":[["place","Which city hosted an event? What belongs in the box?","The city","The country","0","Match the scale of the requested place."],["scope","A location appears in two films. What breaks the tie?","Release order alone","The event in the clue","1","Identify the exact event before choosing its setting."]]}],host=location.hostname,home=()=>location.pathname==='/',select=s=>document.querySelector(s)
  const el=(tag,c,html)=>{const x=document.createElement(tag);x.className=c;x.innerHTML=html;return x}
  const links=data.map(g=>'<a href="'+g.path+'">'+g.title+'</a>').join('')
  const cards=data.map(g=>'<a href="'+g.path+'"><img loading="lazy" width="160" height="90" alt="'+g.title+' game cover" src="'+g.cover+'"><span><b>'+g.title+'</b><small>'+g.hook+'</small></span><span aria-hidden="true">↗</span></a>').join('')
  function update(){
+ if(window.self!==window.top||/(?:^|[/])(?:embed|play|room|challenge|multiplayer)(?:[/]|$)/.test(location.pathname))return
  const f=select('footer'),bar=select('header')
  if(!bar||!f||!select('main'))return
  let menu=select('.play-more-menu,.medical-more nav,.medical-more>div,.play-dropdown,.grain-menu,details[data-play] nav')
  if(!menu){let m=[...bar.querySelectorAll('details')].find(x=>/play more/i.test(x.querySelector('summary')?.textContent));menu=m?.querySelector('nav,div')||m}
  if(menu){
- for(const g of data)if(!menu.querySelector('a[href="'+g.path+'"]')){
+ for(const g of [...data].reverse())if(!menu.querySelector('a[href="'+g.path+'"]')){
  const l=el('a','arc-menu-link',g.title);l.href=g.path;const first=menu.querySelector('a');if(first)first.before(l);else menu.append(l)
  }
  }else if(!select('.arc-extra')){
@@ -20,12 +21,12 @@
  }
  if(home()&&!select('.arc-news')){
  const old=select('.campus-ticker,.medical-updates,.latest-strip,.grain-ticker')
- const announcements=data.map(g=>'<a href="'+g.path+'" target="_blank" rel="noopener noreferrer">'+g.title+' · '+g.hook+' ↗</a>').join('')
+ const announcements=data.map(g=>'<a href="'+g.path+'" target="_blank" rel="noopener noreferrer">'+g.title+' · '+(g.title==='Siege Krillion'?'Christmas challenge · ':'')+g.hook+' ↗</a>').join('')
  const existing=old?[...old.querySelectorAll('a')].filter(a=>!a.closest('[aria-hidden="true"]')).map(a=>a.cloneNode(true)):[]
  let group=el('div','arc-group',announcements)
  for(const link of existing)if(![...group.querySelectorAll('a')].some(a=>a.href===link.href)){const l=el('a','','');l.href=link.href;l.textContent=link.textContent.trim();l.target='_blank';l.rel='noopener noreferrer';group.append(l)}
  let news=el('div','arc-news','<b>NEW</b><div><div class="arc-track"></div></div><button type="button" aria-label="Pause updates">Ⅱ</button>')
- const twin=group.cloneNode(true);twin.inert=true;twin.setAttribute('aria-hidden','true')
+ const twin=group.cloneNode(true);twin.querySelectorAll('a').forEach(a=>a.tabIndex=-1);twin.setAttribute('aria-hidden','true')
  news.querySelector('.arc-track').append(group,twin)
  if(old){old.hidden=true;old.style.setProperty('display','none','important');old.before(news)}
  else (select('.arc-extra')||bar).after(news)
@@ -45,15 +46,17 @@
  const open=select('#arc-open'),back=select('#arc-back'),zoom=select('#arc-zoom'),msg=select('#arc-status'),box=select('.arc-window')
  let frame,timer,deadline
  function stop(){clearInterval(timer);clearTimeout(deadline)}
- function reset(){stop();frame?.remove();frame=null;box.classList.remove('arc-running');open.hidden=false;back.hidden=true;msg.textContent='';open.focus({preventScroll:true})}
+ function reset(){stop();delete player.dataset.ready;player.classList.remove('arc-full');if(document.fullscreenElement===player)document.exitFullscreen().catch(()=>{});sync();frame?.remove();frame=null;box.classList.remove('arc-running');open.hidden=false;back.hidden=true;msg.textContent='';open.focus({preventScroll:true})}
  window.addEventListener('message',e=>{
  if(!frame||e.source!==frame.contentWindow||e.origin!==current.source||e.data!=='game-ready')return
  stop();msg.textContent='';player.dataset.ready='yes'
  })
+ open.disabled=false
  open.onclick=()=>{
  stop();frame?.remove();delete player.dataset.ready
+ if(matchMedia('(max-width:700px),(max-height:480px)').matches&&!document.fullscreenElement){player.classList.add('arc-full');sync()}
  frame=document.createElement('iframe');frame.title=current.title;frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin'
- frame.src=current.source+(open.dataset.entry||current.entry||'/play/');delete open.dataset.entry;box.classList.add('arc-running');open.hidden=true;back.hidden=false;box.append(frame);msg.textContent='Opening game…';box.scrollIntoView({block:'center',behavior:'instant'})
+ frame.src=current.source+(open.dataset.entry||current.entry||'/play/');delete open.dataset.entry;box.classList.add('arc-running');open.hidden=true;back.hidden=false;box.append(frame);msg.textContent='Opening game…';if(!player.classList.contains('arc-full'))box.scrollIntoView({block:'center',behavior:'instant'})
  timer=setInterval(()=>frame?.contentWindow?.postMessage('check-game',current.source),350)
  deadline=setTimeout(()=>{reset();msg.textContent='The game did not respond. Try again or open the official site.';open.querySelector('span').textContent='Try again'},22000)
  }
